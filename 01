@@ -1,0 +1,110 @@
+import random
+import math
+#1.1: Hello World
+
+'''
+print("Hello World")
+'''
+
+#1.2: Carpet Cost
+'''
+def carpet_cost(w,l,c):
+    a = w*l
+    cc = c*a
+    print(cc)
+w = float(input("Enter the width of your room in metres:"))
+l = float(input("Enter the length of your room in metres:"))
+c = float(input("How much does the carpet cost per metres squared?"))
+carpet_cost(w,l,c)
+'''
+
+#1.3: Ball Pit
+
+'''
+def bpvolume(r,h):
+    v = math.pi * (r**2) * h
+    return v
+def bvolume(r2):
+    vb = (4/3)*math.pi*(r2**3)
+    return vb
+
+print("The number of balls required to fill the pit is", bpvolume(1,0.2) / bvolume(0.05))
+'''
+
+#1.4: Dice face 5
+
+
+#1.5: Temperature converter
+
+
+#1.6: Fish tank volume
+
+
+#1.7: Microscopy
+
+
+#1.8: Circle properies
+
+
+#1.9: Energy bill calculator
+
+#2.1: Ride height
+
+
+#2.2: Largest number
+
+
+#2.3: Seasons
+
+
+#2.4: States of water
+
+
+#2.5: HTTPS Status codes
+
+
+#2.6: Currency converter
+
+
+#2.7: Nitrate 
+
+
+#2.8: Exam Grade
+
+
+#2.9: Periodic table
+
+#3.1: Capital city
+
+
+#3.2: Car value
+
+
+#3.3: Adder
+
+
+#3.4: Compound interest
+
+
+#3.5: Valid month
+
+
+#3.6: Cashpoint
+
+
+#3.7: Square root
+
+
+#3.8: PIN
+
+
+#3.9: Measurements
+
+
+#4.1: Polyhedral dice
+
+
+#4.2: Save the change
+
+
+#4.3: Denary to binary
