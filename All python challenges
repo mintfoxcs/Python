@@ -128,3 +128,18 @@ print("The number of balls required to fill the pit is", bpvolume(1,0.2) / bvolu
 
 
 #4.9: Rock, Paper, Scissors
+
+Github steps:
+- Download Github and create an account (personal e-mail is easier to access + use)
+- On VS Code, download the following extensions:
+  - Remote explorer
+  - Github Codespaces
+  - Remote - Tunnels
+- At the bottom left of the screen, click the user icon and turn on remote tunnel access
+- 2 options should pop up at the top of your screen: choose install as a service
+- log in with github
+- You need to log in on both your school pc and your home pc for this to work
+- In github, create a repository
+- Click remote explorer on the bar on the left, and click on the dropdown menu and choose GitHub codespaces
+- Open a new codespace and choose your pre-made repository
+- Once your codespace is open, everything you add to the codespace should automatically save to your GitHub repository
