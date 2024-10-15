@@ -32,15 +32,43 @@ print("The number of balls required to fill the pit is", bpvolume(1,0.2) / bvolu
 '''
 
 #1.4: Dice face 5
-
-
+'''
+print("oooooooooooo")
+print("   o   o ")
+print("  o # # o")
+print("  o  #  o")
+print("  o # # o")
+print("   o   o ")
+print("oooooooooooo")
+'''
 #1.5: Temperature converter
-
-
+'''
+def Degrees(C):
+    F = (C*1.8)+32
+    print(F)
+def Fahrenheit(F):
+    C = (F/1.8)-32
+    print(C)
+q = input("Would you like to convert into Degrees or Farenheit? Choose either: D or F\n")
+if q == "F":
+    C = float(input("What is the temperature in degrees celcius?"))
+    Degrees(C)
+else:
+    F = float(input("What is the temperature in farenheit?"))
+    Fahrenheit(F)
+'''
 #1.6: Fish tank volume
-
-
+'''
+def FishTank(l,d,h):
+    ft = (l*d*h)/1000
+    print(ft)
+H = float(input("What is the height of the fish tank?"))
+D = float(input("What is the depth of the fish tank?"))
+L = float(input("What is the length of the fish tank?"))
+FishTank(L,D,H)
+'''
 #1.7: Microscopy
+
 
 
 #1.8: Circle properies
@@ -128,18 +156,3 @@ print("The number of balls required to fill the pit is", bpvolume(1,0.2) / bvolu
 
 
 #4.9: Rock, Paper, Scissors
-
-Github steps:
-- Download Github and create an account (personal e-mail is easier to access + use)
-- On VS Code, download the following extensions:
-  - Remote explorer
-  - Github Codespaces
-  - Remote - Tunnels
-- At the bottom left of the screen, click the user icon and turn on remote tunnel access
-- 2 options should pop up at the top of your screen: choose install as a service
-- log in with github
-- You need to log in on both your school pc and your home pc for this to work
-- In github, create a repository
-- Click remote explorer on the bar on the left, and click on the dropdown menu and choose GitHub codespaces
-- Open a new codespace and choose your pre-made repository
-- Once your codespace is open, everything you add to the codespace should automatically save to your GitHub repository
