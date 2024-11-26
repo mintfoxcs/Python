@@ -5,7 +5,7 @@ from enemy import Enemy
 pygame.init()
 pygame.font.init()
 clock = pygame.time.Clock()
-screen = pygame.display.set_mode((600,400))
+screen = pygame.display.set_mode((1000,600))
 pygame.display.set_caption("Collision")
 
 charlie = Player("blue",10,10,300,200)
@@ -15,7 +15,9 @@ oliver = Enemy("red",20,20,400,100)
 sprite_list.add(oliver)
 daniel = Enemy("green",50,50,100,100)
 sprite_list.add(daniel)
-start_button = pygame.Rect(200,100,200,200)
+constantino = Enemy("yellow",25,25,random.randint(0,975),random.randint(0,575))
+sprite_list.add(constantino)
+start_button = pygame.Rect(250,150,400,300)
 
 def playerMovement():
     keys = pygame.key.get_pressed()
@@ -44,7 +46,7 @@ def enemyMovement():
     
 
 def collisions():
-    global cd,ld
+    global cd,ld,score
     if pygame.sprite.collide_rect(oliver,charlie):
         currentTime = pygame.time.get_ticks()
         if currentTime - ld > cd:
@@ -52,7 +54,12 @@ def collisions():
             ld = pygame.time.get_ticks()
     if pygame.sprite.collide_rect(charlie,daniel):
         charlie.changeHealth(-10)
+    if pygame.sprite.collide_rect(constantino,charlie):
+        score = score + 1
+        constantino.rect.x = random.randint(0,1000)
+        constantino.rect.y = random.randint(0,600)
 
+score = 0
 start_time = 0
 ld = 0
 cd = 2000
@@ -60,7 +67,7 @@ running = True
 start = True
 gameplay = False
 end = False
-fps = 120
+fps = 60
 deltatime = clock.tick(fps)/1000
 while running:
     screen.fill("white")
@@ -104,6 +111,9 @@ while running:
         font = pygame.font.Font(None, 74)
         text = font.render("'Press r to restart'", True, 'black')
         screen.blit(text,(75,125))
+        font = pygame.font.Font(None, 74)
+        text = font.render(f'Score:{score}', True, 'black')
+        screen.blit(text,(75,200))
         k = pygame.key.get_pressed()
         if k[pygame.K_r]:
             charlie.health = 20
@@ -113,10 +123,3 @@ while running:
     clock.tick(fps)
     pygame.time.get_ticks()
 pygame.quit()
-
-
-
-
-
-
-
